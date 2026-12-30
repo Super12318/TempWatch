@@ -1,0 +1,17 @@
+# Build outputs and downloaded dependencies
+dist/
+vendor/
+deps/
+data/
+*.zip
+
+# Local runtime files
+startup-error.log
+*.log
+
+# IDE / compiler
+.vs/
+bin/
+obj/
+*.user
+*.suo
