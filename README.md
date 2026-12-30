@@ -69,7 +69,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 powershell -NoProfile -ExecutionPolicy Bypass -File .\package.ps1 -Version 1.0.0
 ```
 
-GitHub Actions 工作流 `.github/workflows/build.yml` 会在 push / tag 时构建；推送 `v1.0.0` 标签会自动生成 release 附件。
+GitHub Actions 工作流模板位于 `ci/github-actions-build.yml`。在仓库中把它复制为 `.github/workflows/build.yml` 并提交（需要 token 具有 `workflow` 权限）后，push / tag 会自动构建；推送 `v1.0.0` 标签会自动生成 release 附件。
 
 ## 目录结构
 
